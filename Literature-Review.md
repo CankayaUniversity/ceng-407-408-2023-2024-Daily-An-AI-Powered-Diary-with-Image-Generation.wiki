@@ -27,8 +27,6 @@ In the rapidly evolving area of Artificial Intelligence, its integration into ou
 Yapay zekânın hızla gelişen alanında, günlük hayatımıza entegrasyonu önemli bir husus haline gelmiştir. Bu makale, yapay zekânın kullanımıyla günlük uygulamamızı iyileştirmeye odaklanarak duygu tanıma gibi konuları derinlemesine incelemektedir. Algoritma değerlendirme yoluyla işlevselliği optimize etmeyi hedefliyoruz. Doğal Dil İşlemcisi'ni (NLP) duygu algılama için kullanarak doğru tahminler sağlamaya odaklanıyoruz. Bu makalede bu süreç için farklı yaklaşımları değerlendiriyoruz. Amacımız, uygulamamız için en uygun AI model(ler)ini seçmektir. Bu çalışma, kullanıcılara duygularını daha derinlemesine anlamalarını sağlamayı ve günlük tutma deneyimini devrimselleştirmeyi amaçlamaktadır.
 
 
-[TOC]
-
 
 
 ## Introduction
