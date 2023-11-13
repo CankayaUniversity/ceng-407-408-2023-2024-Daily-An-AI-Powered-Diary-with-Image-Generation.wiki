@@ -72,7 +72,7 @@ _Figure 1 - Word2Vec Model [[6]](https://www.zotero.org/google-docs/?Vm56qM)_
 
 Word2Vec is a neural network model that uses the Word Embeddings method to represent each word with a vector. One important aspect of this method is, now that we have vectors representing our words, we can train neural networks, which work well with vectors and numbers.
 
-Word2Vec model learns by parameter optimization, using a backpropagation algorithm. The model adjusts the vector representations in each iteration of the training process to find a more accurate vector representation of words. There is no need to code a Word2Vec from the start-up in our case. The Word2Vec model exists within the **Gensim **library in Python and can be given tokenized texts to train and can be used together with the **Scikit-learn** library with ease. 
+Word2Vec model learns by parameter optimization, using a backpropagation algorithm. The model adjusts the vector representations in each iteration of the training process to find a more accurate vector representation of words. There is no need to code a Word2Vec from the start-up in our case. The Word2Vec model exists within the **Gensim** library in Python and can be given tokenized texts to train and can be used together with the **Scikit-learn** library with ease. 
 
 Some use cases of this method could be to generate words that associate most with a certain word. We can check this association just by a distance function. Running this distance function for each word in pairs with our certain word then selecting the closest distance pairs we can arrive at the associations and extract semantic meanings. 
 
@@ -81,7 +81,7 @@ Lilleberg, Zhu and Zhang achieved a successful prediction rate of +70% in their 
 
 #### Transformer Based Models for Emotion Detection
 
-For us to understand the Transformer models, we need to understand what is an **attention mechanism** and what is a **self-attention mechanism**. An **attention mechanism** is a mechanism that enables neural networks to focus on the features of the input data dynamically [[8]](https://www.zotero.org/google-docs/?VnRIP7). A **self-attention mechanism** involves an attention mechanism that considers various positions within a single sequence in order to generate a representation for that sequence [[9]](https://www.zotero.org/google-docs/?2rFx5s). Transformer models are using self-attention mechanisms to compute representations of its input [[9]](https://www.zotero.org/google-docs/?dxZ9Kd). This enables them to effectively process and understand context-rich information.
+For us to understand the Transformer models, we need to understand what is an **attention mechanism** and what is a **self-attention mechanism** . An **attention mechanism** is a mechanism that enables neural networks to focus on the features of the input data dynamically [[8]](https://www.zotero.org/google-docs/?VnRIP7). A **self-attention mechanism** involves an attention mechanism that considers various positions within a single sequence in order to generate a representation for that sequence [[9]](https://www.zotero.org/google-docs/?2rFx5s). Transformer models are using self-attention mechanisms to compute representations of its input [[9]](https://www.zotero.org/google-docs/?dxZ9Kd). This enables them to effectively process and understand context-rich information.
 
 
 ![alt_text](https://machinelearningmastery.com/wp-content/uploads/2021/08/attention_research_1.png "image_tooltip")
