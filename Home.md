@@ -18,4 +18,4 @@ A diary app which performs emotion recognition on your journal entries and gener
 ## Documents
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Daily-An-AI-Powered-Diary-with-Image-Generation/wiki/Literature-Review)
 * [Project Workplan](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Daily-An-AI-Powered-Diary-with-Image-Generation/blob/main/Documents/Project%20timeline%20_%20Daily%20-%20Project%20Timeline.pdf)
-* [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Daily-An-AI-Powered-Diary-with-Image-Generation/blob/main/Documents/Project%20timeline%20_%20Daily%20-%20Project%20Timeline.pdf)
+* [Software Requirement Specification](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Daily-An-AI-Powered-Diary-with-Image-Generation/blob/main/Documents/Project%20timeline%20_%20Daily%20-%20Project%20Timeline.pdf)
