@@ -1,13 +1,3 @@
-#### ÇANKAYA UNIVERSITY<a id="docs-internal-guid-bfbda742-7fff-5fe6-21d9-83be94513981"></a>
-
-
-
-
-
-
-
-
-
 # Software Requirements Specification
 
 ## daily: an AI powered journaling application
