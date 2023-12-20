@@ -13,7 +13,7 @@
 * Onurcan Erenel 202011071
 
 ## Project Description
-A diary app which performs emotion recognition on your journal entries and generates images based on the events and emotions that occurred throughout the day. Keeps the journal as an album of images. This way the user can analyze and visualize their journal based on images generated. Daily also provides anonymous journal sharing and reading features to improve user interactivity. User can check their journaling statistics provided by our application and NLP model, which gives an edge to our application compared to standard journaling application.
+A diary application which performs emotion recognition on your diary entries and generates images based on the events and emotions that occurred throughout the day. Keeps the diary as an album of images. This way the user can analyze and visualize their diary based on images generated. Daily also provides anonymous diary sharing and reading features to improve user interactivity. User can check their diary taking statistics provided by our application and NLP model, which gives an edge to our application compared to standard diary application.
 
 ## Documents
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Daily-An-AI-Powered-Diary-with-Image-Generation/wiki/Literature-Review)
