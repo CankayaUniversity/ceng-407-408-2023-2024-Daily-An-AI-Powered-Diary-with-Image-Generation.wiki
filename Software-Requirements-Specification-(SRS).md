@@ -313,9 +313,6 @@ Application:
 
 -
 
-\software requirements specification
-\
-
 
 
 
