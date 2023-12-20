@@ -192,7 +192,7 @@ The platform also improves user interactivity by providing a daily sharing and r
 
 **Use Case:**
 
-********User:
+**User:
 
 - [ ] View album
 
@@ -211,7 +211,7 @@ The platform also improves user interactivity by providing a daily sharing and r
 
 **Use Case:**
 
-********User:
+**User:
 
 - [ ] View album covers
 
