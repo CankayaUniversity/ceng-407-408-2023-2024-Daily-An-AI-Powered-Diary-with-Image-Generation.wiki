@@ -1,4 +1,4 @@
-# DAILY: AN AI POWERED DIARY APPLICATION WITH IMAGE GENERATION
+# Literature Review
 
 **Team Members:**
 
