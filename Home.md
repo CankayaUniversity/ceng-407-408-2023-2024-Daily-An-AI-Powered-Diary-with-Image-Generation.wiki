@@ -1,4 +1,4 @@
-<p align=center> # DAILY: AN AI POWERED JOURNALING APPLICATION WITH IMAGE GENERATION </p>
+<p align=center> <b> <u> DAILY: AN AI POWERED JOURNALING APPLICATION WITH IMAGE GENERATION </u> </b> </p>
 
 <p align=center> <b> <u> Project Advisor </u> </b> </p>
 <p align=center> Asst. Prof. Abdül Kadir Görür  </p>
