@@ -1,4 +1,4 @@
-# Daily: An AI Powered Journaling Application
+# Test Document and Results
 
 ## Table of Contents
 
