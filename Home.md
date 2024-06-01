@@ -3,7 +3,6 @@
 <p align=center> <b> <u> Project Advisor </u> </b> </p>
 <p align=center> Asst. Prof. Abdül Kadir Görür  </p>
 
-***
 
 **Project Members**
 * Fatih Kapiz 202011064
@@ -11,6 +10,8 @@
 * Mehmet Mert Türkmen 201911064
 * Ümit Mete Şahin 202011021
 * Onurcan Erenel 202011071
+
+***
 
 ## Project Description
 A diary application which performs emotion recognition on your diary entries and generates images based on the events and emotions that occurred throughout the day. Keeps the diary as an album of images. This way the user can analyze and visualize their diary based on images generated. Daily also provides anonymous diary sharing and reading features to improve user interactivity. User can check their diary taking statistics provided by our application and NLP model, which gives an edge to our application compared to standard diary application.
