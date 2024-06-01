@@ -1,5 +1,13 @@
 # User Manual
 
+## Releases:
+
+| Date       | Version | Release notes |
+|------------|---------|---------------|
+| 29.05.2024 | V1.0    | First         |
+
+---
+
 ## Table of Contents
 
 1. [Introduction](#introduction)
