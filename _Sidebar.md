@@ -9,3 +9,4 @@
 #### [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Daily-An-AI-Powered-Diary-with-Image-Generation/wiki/User-Manual)
 #### [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Daily-An-AI-Powered-Diary-with-Image-Generation/blob/main/Documents/Project%20Poster.pdf)
 #### [408 Report](https://github.com/CankayaUniversity/ceng-407-408-2023-2024-Daily-An-AI-Powered-Diary-with-Image-Generation/blob/main/Documents/408_REPORT.pdf)
+#### [Demo Video](https://youtu.be/pAOSct6ik44?si=lJEKU_XSVA7apc5h)
